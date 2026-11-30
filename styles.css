@@ -36,7 +36,7 @@ body {
     background-color: var(--background);
     font-size: 26px;
     font-family: system-ui;
-    padding: 10%;
+    padding: 5%;
     color: var(--text);
     transition: background-color 0.35s ease;
 }
