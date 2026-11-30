@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
     <rect width="64" height="64" rx="4" fill="#756dff" />
-    <text id="ST" xml:space="preserve" x="10" y="48" font-family="SF Pro" font-size="42" fill="#ededed">ST</text>
+    <text id="ST" xml:space="preserve" x="10" y="48" font-family="system-ui" font-size="42" fill="#ededed">ST</text>
 </svg>
